@@ -1,0 +1,19 @@
+/*! Halo · Tailwind CSS theme · Motionmart · © 2026 Motionmart. MIT License. */
+/* Tailwind CSS v4. Import this file once, after Tailwind, in your global CSS:
+ *   @import "tailwindcss";
+ *   @import "./halo.css";
+ * The pack colours become Tailwind colours (bg-halo-accent, text-halo-ink, border-halo-accent/40 ...),
+ * and changing them here recolours every Halo component as well.
+ * Tailwind CSS v3: keep only the :root block with the hex values, and add
+ *   colors: { 'halo-accent': 'var(--halo-accent)', 'halo-ink': 'var(--halo-ink)' } to theme.extend in tailwind.config. */
+@theme {
+  --color-halo-accent: #ff7a1a;
+  --color-halo-ink: #1a0b02;
+}
+
+@layer base {
+  :root {
+    --halo-accent: var(--color-halo-accent);
+    --halo-ink: var(--color-halo-ink);
+  }
+}
