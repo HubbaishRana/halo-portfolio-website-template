@@ -1,5 +1,5 @@
 /*!
- * Home · Motionmart · Halo portfolio kit
+ * Home, Motionmart, Halo portfolio kit
  * © 2026 Motionmart. Licensed for unlimited personal and commercial projects.
  * Redistribution or resale as components, templates or UI kits is not permitted.
  *
@@ -11,7 +11,7 @@
  */
 const CSS = `
 .mmah__hero{position:relative;min-height:clamp(700px,60cqi,940px);overflow:hidden;background:radial-gradient(60% 55% at 50% 44%,color-mix(in srgb,var(--mmak-a) 78%,#3a1500) 0%,color-mix(in srgb,var(--mmak-a) 34%,#120804) 42%,var(--mmak-bg) 78%)}
-.mmak--light .mmah__hero{background:radial-gradient(60% 55% at 50% 44%,color-mix(in srgb,var(--mmak-a) 70%,#fff) 0%,color-mix(in srgb,var(--mmak-a) 22%,#f3efe9) 46%,var(--mmak-bg) 80%)}
+.mmak--light .mmah__hero{background:radial-gradient(60% 55% at 50% 44%,color-mix(in srgb,var(--mmak-a) 70%,#fff) 0%,color-mix(in srgb,var(--mmak-a) 22%,#f2f2f1) 46%,var(--mmak-bg) 80%)}
 .mmah__dots{position:absolute;inset:0;width:100%;height:100%;display:block}
 .mmah__me{position:absolute;left:50%;bottom:0;height:88%;max-width:none;transform:translateX(-50%);will-change:transform;filter:drop-shadow(0 30px 60px rgb(0 0 0/.45))}
 .mmah__me.fallback{-webkit-mask:radial-gradient(60% 62% at 50% 45%,#000 55%,transparent 72%);mask:radial-gradient(60% 62% at 50% 45%,#000 55%,transparent 72%)}
@@ -25,7 +25,7 @@ const CSS = `
 .mmah__state{font-size:clamp(28px,3.6cqi,52px);line-height:1.18;letter-spacing:-.03em}
 .mmah__state span{opacity:.14;transition:opacity .25s}
 .mmah__state span.on{opacity:1}
-.mmah__state em{font-style:italic;font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;color:var(--mmak-a)}
+.mmah__state em{font-style:normal;color:var(--mmak-a)}
 .mmah__work{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(18px,2.4cqi,32px)}
 .mmah__p{display:block;text-align:left;cursor:none}
 .mmah__p:nth-child(even){margin-top:clamp(40px,7cqi,110px)}
@@ -86,9 +86,9 @@ const QUOTES = [
   ["c3", "He asked better questions about our business than our consultants did, then made the answers look obvious.", "Andre Lewis", "Founder, Kite"]
 ];
 const HALO_CSS = `
-.mmak{--mmak-a:var(--halo-accent,#ff7a1a);--mmak-ink:var(--halo-ink,#1a0b02);--mmak-bg:#0d0b0a;--mmak-bg2:#15110f;--mmak-card:#1a1614;--mmak-text:#f4eee7;--mmak-soft:#a0968c;--mmak-line:rgb(255 240 225/.1);--mmak-num:"SF Pro Display",-apple-system,"Segoe UI Variable Display","Segoe UI",Roboto,"Helvetica Neue",system-ui,sans-serif;--gx:clamp(18px,3.4cqi,56px);--wmax:1360px;
+.mmak{--mmak-a:var(--halo-accent,#ff7a1a);--mmak-ink:var(--halo-ink,#1a0b02);--mmak-bg:#0d0b0a;--mmak-bg2:#15110f;--mmak-card:#1a1614;--mmak-text:#f2f0ee;--mmak-soft:#a0968c;--mmak-line:rgb(255 240 225/.1);--mmak-num:"SF Pro Display",-apple-system,"Segoe UI Variable Display","Segoe UI",Roboto,"Helvetica Neue",system-ui,sans-serif;--gx:clamp(18px,3.4cqi,56px);--wmax:1360px;
 position:relative;width:100%;container-type:inline-size;background:var(--mmak-bg);color:var(--mmak-text);font:15.5px/1.6 var(--mm-font-body,system-ui,sans-serif);-webkit-font-smoothing:antialiased;overflow-x:clip}
-.mmak.mmak--light{--mmak-bg:#f3efe9;--mmak-bg2:#ebe5dc;--mmak-card:#fffdf9;--mmak-text:#1a1512;--mmak-soft:#6f665d;--mmak-line:rgb(26 21 18/.1)}
+.mmak.mmak--light{--mmak-bg:#f2f2f1;--mmak-bg2:#e8e8e6;--mmak-card:#ffffff;--mmak-text:#1a1512;--mmak-soft:#6f665d;--mmak-line:rgb(26 21 18/.1)}
 .mmak,.mmak *{box-sizing:border-box}
 :where(.mmak) button,:where(.mmak) input,:where(.mmak) textarea{font:inherit;color:inherit;border:0;background:none;padding:0;margin:0}
 :where(.mmak) button{cursor:pointer}
@@ -99,9 +99,10 @@ position:relative;width:100%;container-type:inline-size;background:var(--mmak-bg
 .mmak__w{max-width:var(--wmax);margin:0 auto;padding:0 var(--gx)}
 .mmak__sec{padding:clamp(44px,4.6vw,66px) 0}
 .mmak__eye{display:inline-flex;align-items:center;gap:10px;margin-bottom:16px;font-size:12.5px;font-weight:500;letter-spacing:.02em;color:var(--mmak-soft)}
+.mmak .mmak__sub{margin:0 0 20px;font-size:clamp(20px,2cqi,28px);font-weight:400;letter-spacing:-.01em;line-height:1.2;color:var(--mmak-text)}
 .mmak__eye::before{content:"";width:18px;height:1px;background:var(--mmak-a)}
 .mmak__h2{font-size:clamp(36px,5.2cqi,76px)}
-.mmak__h2 em{font-style:italic;font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;font-weight:400;color:var(--mmak-a)}
+.mmak__h2 em{font-style:normal;font-weight:400;color:var(--mmak-a)}
 .mmak__lead{margin:18px 0 0;max-width:50ch;font-size:clamp(16px,1.35cqi,19px);color:var(--mmak-soft)}
 .mmak__nav{position:absolute;z-index:20;left:0;right:0;top:0}
 .mmak__nav--solid{position:sticky;background:color-mix(in srgb,var(--mmak-bg) 92%,transparent);box-shadow:0 1px 0 var(--mmak-line)}
@@ -138,10 +139,7 @@ position:relative;width:100%;container-type:inline-size;background:var(--mmak-bg
 .mmak__legal{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:40px;font-size:12.5px;color:var(--mmak-soft)}
 .mmak__clock{font-variant-numeric:tabular-nums}
 .mmak__avail{display:inline-flex;align-items:center;gap:10px;font-size:13.5px;color:var(--mmak-soft)}
-.mmak__avail i{width:8px;height:8px;border-radius:50%;background:#58d68d;box-shadow:0 0 0 0 rgb(88 214 141/.5);animation:mmak-pulse 2.2s ease-out infinite}
-@keyframes mmak-pulse{0%{box-shadow:0 0 0 0 rgb(88 214 141/.5)}100%{box-shadow:0 0 0 9px rgb(88 214 141/0)}}
-.mmak [data-rv]{opacity:0;transform:translateY(28px);transition:opacity 1s cubic-bezier(.16,1,.3,1),transform 1.1s cubic-bezier(.16,1,.3,1);transition-delay:var(--d,0s)}
-.mmak [data-rv].in{opacity:1;transform:none}
+.mmak__avail i{width:8px;height:8px;border-radius:50%;background:#58d68d}
 .mmak__mask{display:block;overflow:hidden;padding-bottom:.06em}
 .mmak__mask > span{display:block;transform:translateY(105%);transition:transform 1.1s cubic-bezier(.16,1,.3,1);transition-delay:var(--d,0s)}
 .mmak__mask.in > span{transform:none}
@@ -156,7 +154,7 @@ position:relative;width:100%;container-type:inline-size;background:var(--mmak-bg
 :where(.mmak__layer > div > *){pointer-events:auto}
 .mmak-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 @container (max-width:820px){.mmak__links{display:none}.mmak__navin{justify-content:space-between}.mmak__fgrid{grid-template-columns:1fr 1fr}.mmak__fgrid > :first-child{grid-column:1/-1}}
-@media (prefers-reduced-motion:reduce){.mmak *{transition-duration:.01s!important;animation:none!important}.mmak [data-rv]{opacity:1;transform:none}.mmak__mask > span{transform:none}}
+@media (prefers-reduced-motion:reduce){.mmak *{transition-duration:.01s!important;animation:none!important}.mmak__mask > span{transform:none}}
 `;
 function haloInjectCss() {
   if (typeof document === "undefined" || document.getElementById("mmak-css")) return;
@@ -264,14 +262,14 @@ function haloTime(tz = "Europe/Lisbon") {
 }
 function haloFooter(email = "hello@leomarin.example") {
   return `<footer class="mmak__foot"><div class="mmak__w">
-    <div class="mmak__eye">Have something in mind?</div>
+    <h2 class="mmak__sub">Have something in mind?</h2>
     <button type="button" class="mmak__fbig" data-copy="${email}" aria-label="Copy ${email}">${"Let\u2019s talk".split("").map((c) => `<span>${c === " " ? "&nbsp;" : c}</span>`).join("")}<span style="color:var(--mmak-a)">.</span></button>
-    <p class="mmak__lead">${email} \xB7 I reply within a day.</p>
-    <div class="mmak__fgrid"><div><span class="mmak__avail"><i></i>Taking two projects from January</span><p style="margin:10px 0 0;font-size:13px;color:var(--mmak-soft)">Lisbon \xB7 <span class="mmak__clock" data-clock>${haloTime()}</span> local time</p></div>
+    <p class="mmak__lead">${email}. I reply within a day.</p>
+    <div class="mmak__fgrid"><div><span class="mmak__avail"><i></i>Taking two projects from January</span><p style="margin:10px 0 0;font-size:13px;color:var(--mmak-soft)">Lisbon, <span class="mmak__clock" data-clock>${haloTime()}</span> local time</p></div>
       <div><h4>Pages</h4><button type="button" data-nav="work">Work</button><button type="button" data-nav="about">About</button><button type="button" data-nav="contact">Contact</button></div>
       <div><h4>Elsewhere</h4><a href="#" onclick="return false">Dribbble</a><a href="#" onclick="return false">LinkedIn</a><a href="#" onclick="return false">GitHub</a><a href="#" onclick="return false">Read.cv</a></div>
       <div><h4>Notes</h4><a href="#" onclick="return false">Writing</a><a href="#" onclick="return false">Talks</a><a href="#" onclick="return false">Newsletter</a></div></div>
-    <div class="mmak__legal"><span>\xA9 2026 ${HALO_NAME.join(" ")} \xB7 Demo content</span><span>Designed and built by hand</span></div>
+    <div class="mmak__legal"><span>\xA9 2026 ${HALO_NAME.join(" ")}, Demo content</span><span>Designed and built by hand</span></div>
   </div></footer>`;
 }
 const HALO_PHOTOS = {
@@ -342,7 +340,7 @@ function haloMotion(root) {
     }),
     { threshold: 0.15 }
   );
-  root.querySelectorAll("[data-rv],.mmak__mask,[data-n]").forEach((el) => haloReduced() ? el.classList.add("in") : io.observe(el));
+  root.querySelectorAll(".mmak__mask,[data-n]").forEach((el) => haloReduced() ? el.classList.add("in") : io.observe(el));
   const px = Array.from(root.querySelectorAll("[data-px]"));
   let raf = 0;
   const tick = () => {
@@ -410,7 +408,7 @@ function haloFootWire(root, toast) {
   big?.addEventListener("click", () => {
     navigator.clipboard?.writeText(big.dataset.copy).catch(() => {
     });
-    toast("Email copied \xB7 talk soon", "copy");
+    toast("Email copied", "copy");
   });
   big?.querySelectorAll("span").forEach((s, i) => {
     s.addEventListener("mouseenter", () => {
@@ -628,23 +626,23 @@ function createHaloHome(host, opts = {}) {
       ${haloNav("home", false, name)}
       <h1 class="mmak-sr">${name.join(" ")}, ${opts.role ?? "product designer and front-end engineer"}</h1>
       <div class="mmah__low"><div class="mmak__w">
-        <div class="mmah__pitch"><p>I design and build interfaces for fintech and climate companies, from the first sketch to the code that ships.</p><button type="button" class="mmak__btn" data-nav="contact">Book a free call ${haloIcon("arrow", 18)}</button></div>
-        <div class="mmah__side"><span class="mmak__avail"><i></i>Two slots open from January</span><small>Product designer \xB7 Lisbon \xB7 since 2017</small></div>
+        <div class="mmah__pitch"><p>I design and build interfaces for fintech and climate companies, from the first sketch to the code that ships.</p><button type="button" class="mmak__btn" data-nav="contact">Book a free call</button></div>
+        <div class="mmah__side"><span class="mmak__avail"><i></i>Two slots open from January</span><small>Product designer in Lisbon since 2017</small></div>
       </div></div>
     </section>
-    <section class="mmak__sec"><div class="mmak__w"><div class="mmak__eye">What I do</div><p class="mmah__state" data-state>${state.split(" ").map((w) => w.startsWith("*") || w.endsWith("*") ? `<span><em>${w.replace(/\*/g, "")}</em></span>` : `<span>${w}</span>`).join(" ")}</p></div></section>
+    <section class="mmak__sec"><div class="mmak__w"><h2 class="mmak__sub">What I do</h2><p class="mmah__state" data-state>${state.split(" ").map((w) => w.startsWith("*") || w.endsWith("*") ? `<span><em>${w.replace(/\*/g, "")}</em></span>` : `<span>${w}</span>`).join(" ")}</p></div></section>
     <section class="mmak__sec" style="padding-top:0"><div class="mmak__w">
-      <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:clamp(28px,4cqi,56px)"><h2 class="mmak__h2"><span class="mmak__mask"><span>Selected work</span></span></h2><button type="button" class="mmak__btn mmak__btn--ghost" data-nav="work">All projects ${haloIcon("arrow", 18)}</button></div>
-      <div class="mmah__work">${HALO_WORK.slice(0, 4).map((p, i) => `<button type="button" class="mmah__p" data-rv data-case style="--d:${i % 2 * 0.1}s;--t:${p.tone}" data-cur="View case" aria-label="${p.title} case study"><div class="mmah__pi">${haloImg(ph, p.photo, p.title, 1100, 0, 30)}</div><div class="mmah__pm"><h3>${p.title}</h3><span>${p.year}</span></div><p>${p.line}</p><div class="mmah__tags">${p.tags.map((t) => `<span>${t}</span>`).join("")}</div></button>`).join("")}</div>
+      <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:clamp(28px,4cqi,56px)"><h2 class="mmak__h2"><span class="mmak__mask"><span>Selected work</span></span></h2><button type="button" class="mmak__btn mmak__btn--ghost" data-nav="work">All projects</button></div>
+      <div class="mmah__work">${HALO_WORK.slice(0, 4).map((p, i) => `<button type="button" class="mmah__p" data-case style="--d:${i % 2 * 0.1}s;--t:${p.tone}" data-cur="View case" aria-label="${p.title} case study"><div class="mmah__pi">${haloImg(ph, p.photo, p.title, 1100, 0, 30)}</div><div class="mmah__pm"><h3>${p.title}</h3><span>${p.year}</span></div><p>${p.line}</p><div class="mmah__tags">${p.tags.map((t) => `<span>${t}</span>`).join("")}</div></button>`).join("")}</div>
     </div></section>
     <section class="mmak__sec" style="padding-top:0"><div class="mmak__w">
-      <div class="mmak__eye">Services</div>
-      <div class="mmah__svc" data-rv>${[["Product design", ["Research and journeys", "Flows and prototypes", "Design systems", "Usability testing"]], ["Front-end build", ["React and TypeScript", "Motion and WebGL", "Accessible components", "Performance budgets"]], ["Brand for product", ["Identity and naming", "Marketing sites", "Launch films", "Pitch decks"]]].map(([t, l], i) => `<div class="mmah__s"><span class="mmak__num">0${i + 1}</span><h3>${t}</h3><ul>${l.map((x) => `<li>${x}</li>`).join("")}</ul></div>`).join("")}</div>
+      <h2 class="mmak__sub">Services</h2>
+      <div class="mmah__svc">${[["Product design", ["Research and journeys", "Flows and prototypes", "Design systems", "Usability testing"]], ["Front-end build", ["React and TypeScript", "Motion and WebGL", "Accessible components", "Performance budgets"]], ["Brand for product", ["Identity and naming", "Marketing sites", "Launch films", "Pitch decks"]]].map(([t, l]) => `<div class="mmah__s"><h3>${t}</h3><ul>${l.map((x) => `<li>${x}</li>`).join("")}</ul></div>`).join("")}</div>
     </div></section>
     <section style="padding-bottom:clamp(44px,4.6vw,66px)"><div class="mmah__mq" aria-label="Clients"><div>${[...CLIENTS, ...CLIENTS].map(([n, s]) => `<span><svg viewBox="0 0 24 24" aria-hidden="true">${s}</svg>${n}</span>`).join("")}</div></div>
       <div class="mmak__w"><div class="mmah__nums"><div><span class="mmak__num" data-n="9">0</span>years designing products</div><div><span class="mmak__num" data-n="34">00</span>products shipped</div><div><span class="mmak__num" data-n="6.2m">0.0m</span>people use them</div><div><span class="mmak__num" data-n="12">00</span>design awards</div></div></div></section>
     <section class="mmak__sec" style="padding-top:0"><div class="mmak__w mmah__q">
-      <div><div class="mmak__eye">Kind words</div><div class="mmah__qs" aria-live="polite">${QUOTES.map(([k, q, n, r], i) => `<figure class="${i ? "" : "on"}"><blockquote>\u201C${q}\u201D</blockquote><figcaption>${haloImg(ph, k, n, 120, 120)}<div><b>${n}</b>${r}</div></figcaption></figure>`).join("")}</div></div>
+      <div><h2 class="mmak__sub">Kind words</h2><div class="mmah__qs" aria-live="polite">${QUOTES.map(([k, q, n, r], i) => `<figure class="${i ? "" : "on"}"><blockquote>\u201C${q}\u201D</blockquote><figcaption>${haloImg(ph, k, n, 120, 120)}<div><b>${n}</b>${r}</div></figcaption></figure>`).join("")}</div></div>
       <div class="mmah__qn"><button type="button" aria-label="Previous quote" data-qp style="transform:scaleX(-1)">${haloIcon("arrow", 18)}</button><button type="button" aria-label="Next quote" data-qn>${haloIcon("arrow", 18)}</button></div>
     </div></section>
     ${haloFooter()}`;

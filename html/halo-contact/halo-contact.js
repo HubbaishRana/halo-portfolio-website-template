@@ -1,5 +1,5 @@
 /*!
- * Contact · Motionmart · Halo portfolio kit
+ * Contact, Motionmart, Halo portfolio kit
  * © 2026 Motionmart. Licensed for unlimited personal and commercial projects.
  * Redistribution or resale as components, templates or UI kits is not permitted.
  *
@@ -65,9 +65,9 @@ function injectCss() {
   document.head.appendChild(s);
 }
 const HALO_CSS = `
-.mmak{--mmak-a:var(--halo-accent,#ff7a1a);--mmak-ink:var(--halo-ink,#1a0b02);--mmak-bg:#0d0b0a;--mmak-bg2:#15110f;--mmak-card:#1a1614;--mmak-text:#f4eee7;--mmak-soft:#a0968c;--mmak-line:rgb(255 240 225/.1);--mmak-num:"SF Pro Display",-apple-system,"Segoe UI Variable Display","Segoe UI",Roboto,"Helvetica Neue",system-ui,sans-serif;--gx:clamp(18px,3.4cqi,56px);--wmax:1360px;
+.mmak{--mmak-a:var(--halo-accent,#ff7a1a);--mmak-ink:var(--halo-ink,#1a0b02);--mmak-bg:#0d0b0a;--mmak-bg2:#15110f;--mmak-card:#1a1614;--mmak-text:#f2f0ee;--mmak-soft:#a0968c;--mmak-line:rgb(255 240 225/.1);--mmak-num:"SF Pro Display",-apple-system,"Segoe UI Variable Display","Segoe UI",Roboto,"Helvetica Neue",system-ui,sans-serif;--gx:clamp(18px,3.4cqi,56px);--wmax:1360px;
 position:relative;width:100%;container-type:inline-size;background:var(--mmak-bg);color:var(--mmak-text);font:15.5px/1.6 var(--mm-font-body,system-ui,sans-serif);-webkit-font-smoothing:antialiased;overflow-x:clip}
-.mmak.mmak--light{--mmak-bg:#f3efe9;--mmak-bg2:#ebe5dc;--mmak-card:#fffdf9;--mmak-text:#1a1512;--mmak-soft:#6f665d;--mmak-line:rgb(26 21 18/.1)}
+.mmak.mmak--light{--mmak-bg:#f2f2f1;--mmak-bg2:#e8e8e6;--mmak-card:#ffffff;--mmak-text:#1a1512;--mmak-soft:#6f665d;--mmak-line:rgb(26 21 18/.1)}
 .mmak,.mmak *{box-sizing:border-box}
 :where(.mmak) button,:where(.mmak) input,:where(.mmak) textarea{font:inherit;color:inherit;border:0;background:none;padding:0;margin:0}
 :where(.mmak) button{cursor:pointer}
@@ -78,9 +78,10 @@ position:relative;width:100%;container-type:inline-size;background:var(--mmak-bg
 .mmak__w{max-width:var(--wmax);margin:0 auto;padding:0 var(--gx)}
 .mmak__sec{padding:clamp(44px,4.6vw,66px) 0}
 .mmak__eye{display:inline-flex;align-items:center;gap:10px;margin-bottom:16px;font-size:12.5px;font-weight:500;letter-spacing:.02em;color:var(--mmak-soft)}
+.mmak .mmak__sub{margin:0 0 20px;font-size:clamp(20px,2cqi,28px);font-weight:400;letter-spacing:-.01em;line-height:1.2;color:var(--mmak-text)}
 .mmak__eye::before{content:"";width:18px;height:1px;background:var(--mmak-a)}
 .mmak__h2{font-size:clamp(36px,5.2cqi,76px)}
-.mmak__h2 em{font-style:italic;font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;font-weight:400;color:var(--mmak-a)}
+.mmak__h2 em{font-style:normal;font-weight:400;color:var(--mmak-a)}
 .mmak__lead{margin:18px 0 0;max-width:50ch;font-size:clamp(16px,1.35cqi,19px);color:var(--mmak-soft)}
 .mmak__nav{position:absolute;z-index:20;left:0;right:0;top:0}
 .mmak__nav--solid{position:sticky;background:color-mix(in srgb,var(--mmak-bg) 92%,transparent);box-shadow:0 1px 0 var(--mmak-line)}
@@ -117,10 +118,7 @@ position:relative;width:100%;container-type:inline-size;background:var(--mmak-bg
 .mmak__legal{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:40px;font-size:12.5px;color:var(--mmak-soft)}
 .mmak__clock{font-variant-numeric:tabular-nums}
 .mmak__avail{display:inline-flex;align-items:center;gap:10px;font-size:13.5px;color:var(--mmak-soft)}
-.mmak__avail i{width:8px;height:8px;border-radius:50%;background:#58d68d;box-shadow:0 0 0 0 rgb(88 214 141/.5);animation:mmak-pulse 2.2s ease-out infinite}
-@keyframes mmak-pulse{0%{box-shadow:0 0 0 0 rgb(88 214 141/.5)}100%{box-shadow:0 0 0 9px rgb(88 214 141/0)}}
-.mmak [data-rv]{opacity:0;transform:translateY(28px);transition:opacity 1s cubic-bezier(.16,1,.3,1),transform 1.1s cubic-bezier(.16,1,.3,1);transition-delay:var(--d,0s)}
-.mmak [data-rv].in{opacity:1;transform:none}
+.mmak__avail i{width:8px;height:8px;border-radius:50%;background:#58d68d}
 .mmak__mask{display:block;overflow:hidden;padding-bottom:.06em}
 .mmak__mask > span{display:block;transform:translateY(105%);transition:transform 1.1s cubic-bezier(.16,1,.3,1);transition-delay:var(--d,0s)}
 .mmak__mask.in > span{transform:none}
@@ -135,7 +133,7 @@ position:relative;width:100%;container-type:inline-size;background:var(--mmak-bg
 :where(.mmak__layer > div > *){pointer-events:auto}
 .mmak-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 @container (max-width:820px){.mmak__links{display:none}.mmak__navin{justify-content:space-between}.mmak__fgrid{grid-template-columns:1fr 1fr}.mmak__fgrid > :first-child{grid-column:1/-1}}
-@media (prefers-reduced-motion:reduce){.mmak *{transition-duration:.01s!important;animation:none!important}.mmak [data-rv]{opacity:1;transform:none}.mmak__mask > span{transform:none}}
+@media (prefers-reduced-motion:reduce){.mmak *{transition-duration:.01s!important;animation:none!important}.mmak__mask > span{transform:none}}
 `;
 function haloInjectCss() {
   if (typeof document === "undefined" || document.getElementById("mmak-css")) return;
@@ -243,14 +241,14 @@ function haloTime(tz = "Europe/Lisbon") {
 }
 function haloFooter(email = "hello@leomarin.example") {
   return `<footer class="mmak__foot"><div class="mmak__w">
-    <div class="mmak__eye">Have something in mind?</div>
+    <h2 class="mmak__sub">Have something in mind?</h2>
     <button type="button" class="mmak__fbig" data-copy="${email}" aria-label="Copy ${email}">${"Let\u2019s talk".split("").map((c) => `<span>${c === " " ? "&nbsp;" : c}</span>`).join("")}<span style="color:var(--mmak-a)">.</span></button>
-    <p class="mmak__lead">${email} \xB7 I reply within a day.</p>
-    <div class="mmak__fgrid"><div><span class="mmak__avail"><i></i>Taking two projects from January</span><p style="margin:10px 0 0;font-size:13px;color:var(--mmak-soft)">Lisbon \xB7 <span class="mmak__clock" data-clock>${haloTime()}</span> local time</p></div>
+    <p class="mmak__lead">${email}. I reply within a day.</p>
+    <div class="mmak__fgrid"><div><span class="mmak__avail"><i></i>Taking two projects from January</span><p style="margin:10px 0 0;font-size:13px;color:var(--mmak-soft)">Lisbon, <span class="mmak__clock" data-clock>${haloTime()}</span> local time</p></div>
       <div><h4>Pages</h4><button type="button" data-nav="work">Work</button><button type="button" data-nav="about">About</button><button type="button" data-nav="contact">Contact</button></div>
       <div><h4>Elsewhere</h4><a href="#" onclick="return false">Dribbble</a><a href="#" onclick="return false">LinkedIn</a><a href="#" onclick="return false">GitHub</a><a href="#" onclick="return false">Read.cv</a></div>
       <div><h4>Notes</h4><a href="#" onclick="return false">Writing</a><a href="#" onclick="return false">Talks</a><a href="#" onclick="return false">Newsletter</a></div></div>
-    <div class="mmak__legal"><span>\xA9 2026 ${HALO_NAME.join(" ")} \xB7 Demo content</span><span>Designed and built by hand</span></div>
+    <div class="mmak__legal"><span>\xA9 2026 ${HALO_NAME.join(" ")}, Demo content</span><span>Designed and built by hand</span></div>
   </div></footer>`;
 }
 const HALO_PHOTOS = {
@@ -321,7 +319,7 @@ function haloMotion(root) {
     }),
     { threshold: 0.15 }
   );
-  root.querySelectorAll("[data-rv],.mmak__mask,[data-n]").forEach((el) => haloReduced() ? el.classList.add("in") : io.observe(el));
+  root.querySelectorAll(".mmak__mask,[data-n]").forEach((el) => haloReduced() ? el.classList.add("in") : io.observe(el));
   const px = Array.from(root.querySelectorAll("[data-px]"));
   let raf = 0;
   const tick = () => {
@@ -389,7 +387,7 @@ function haloFootWire(root, toast) {
   big?.addEventListener("click", () => {
     navigator.clipboard?.writeText(big.dataset.copy).catch(() => {
     });
-    toast("Email copied \xB7 talk soon", "copy");
+    toast("Email copied", "copy");
   });
   big?.querySelectorAll("span").forEach((s, i) => {
     s.addEventListener("mouseenter", () => {
@@ -602,12 +600,12 @@ function createHaloContact(host, opts = {}) {
   root.innerHTML = `
     ${haloNav("contact")}
     <div class="mmak__w">
-      <div class="mmae__top"><div class="mmak__eye">Contact</div><h1 class="mmak__h2" style="font-size:clamp(40px,5.6cqi,84px)"><span class="mmak__mask"><span>Tell me what you are building.</span></span></h1>
+      <div class="mmae__top"><h1 class="mmak__h2" style="font-size:clamp(40px,5.6cqi,84px)"><span class="mmak__mask"><span>Tell me what you are building.</span></span></h1>
         <button type="button" class="mmae__mail" data-copy aria-label="Copy ${email}"><span>${email}</span><i>${haloIcon("copy", 22)}</i></button>
         <div class="mmae__info"><div>Local time in Lisbon<b data-clock2>${haloTime()}</b></div><div>Usually replies<b>within a day</b></div><div>Calls<b>Tue and Thu</b></div></div></div>
       <div class="mmae__grid">
-        <div><div class="mmak__eye">Availability</div><div class="mmae__months" data-months>${[["January", 0.4, "2 slots open"], ["February", 0.7, "1 slot open"], ["March", 1, "Booked", true], ["April", 0.2, "Open"]].map(([m, f, l, full]) => `<div class="mmae__m${full ? " full" : ""}"><span>${m}</span><i><b style="--f:${f}"></b></i><span>${l}</span></div>`).join("")}</div>
-          <p class="mmak__lead" style="font-size:15px">I take two projects at a time so each gets real focus. If the timing is off, I will say so and recommend someone good.</p></div>
+        <div><h2 class="mmak__sub">Availability</h2><div class="mmae__months" data-months>${[["January", 0.4, "2 slots open"], ["February", 0.7, "1 slot open"], ["March", 1, "Booked", true], ["April", 0.2, "Open"]].map(([m, f, l, full]) => `<div class="mmae__m${full ? " full" : ""}"><span>${m}</span><i><b style="--f:${f}"></b></i><span>${l}</span></div>`).join("")}</div>
+          <p class="mmak__lead" style="font-size:15px">I take two projects at a time so each gets my full attention. If the timing is off, I will say so and recommend someone good.</p></div>
         <form class="mmae__form" data-form novalidate>
           <h2>Start a brief</h2>
           <div class="mmae__q"><span>What do you need?</span><div class="mmae__chips" role="group" aria-label="Project type">${TYPES.map((t, i) => `<button type="button" class="mmak__chip" aria-pressed="${i === 0}" data-type="${t}">${t}</button>`).join("")}</div></div>
@@ -615,7 +613,7 @@ function createHaloContact(host, opts = {}) {
           <div class="mmae__q"><span>When?</span><div class="mmae__chips" role="radiogroup" aria-label="Timeline">${WHEN.map((t, i) => `<button type="button" class="mmak__chip" role="radio" aria-pressed="${i === 1}" data-when="${t}">${t}</button>`).join("")}</div></div>
           <div class="mmae__two"><label class="mmae__f"><input type="text" placeholder="Your name" aria-label="Your name" data-n><small></small></label><label class="mmae__f"><input type="email" placeholder="Email" aria-label="Email" data-e><small></small></label></div>
           <label class="mmae__f"><textarea rows="3" placeholder="A few lines about the project" aria-label="About the project" data-m></textarea></label>
-          <button type="submit" class="mmak__btn mmak__btn--a mmae__send">Send brief ${haloIcon("arrow", 18)}</button>
+          <button type="submit" class="mmak__btn mmak__btn--a mmae__send">Send brief</button>
           <div class="mmae__done" role="status"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32"/><path d="M19 33l9 9 17-19"/></svg><b data-thanks>Thanks, brief received.</b><p>I will read it tonight and reply tomorrow with a few questions and a slot for a call.</p></div>
         </form>
       </div>

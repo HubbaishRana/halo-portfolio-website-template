@@ -1,5 +1,5 @@
 /*!
- * Case study · Motionmart · Halo portfolio kit
+ * Case study, Motionmart, Halo portfolio kit
  * © 2026 Motionmart. Licensed for unlimited personal and commercial projects.
  * Redistribution or resale as components, templates or UI kits is not permitted.
  *
@@ -53,9 +53,9 @@ function injectCss() {
   document.head.appendChild(s);
 }
 const HALO_CSS = `
-.mmak{--mmak-a:var(--halo-accent,#ff7a1a);--mmak-ink:var(--halo-ink,#1a0b02);--mmak-bg:#0d0b0a;--mmak-bg2:#15110f;--mmak-card:#1a1614;--mmak-text:#f4eee7;--mmak-soft:#a0968c;--mmak-line:rgb(255 240 225/.1);--mmak-num:"SF Pro Display",-apple-system,"Segoe UI Variable Display","Segoe UI",Roboto,"Helvetica Neue",system-ui,sans-serif;--gx:clamp(18px,3.4cqi,56px);--wmax:1360px;
+.mmak{--mmak-a:var(--halo-accent,#ff7a1a);--mmak-ink:var(--halo-ink,#1a0b02);--mmak-bg:#0d0b0a;--mmak-bg2:#15110f;--mmak-card:#1a1614;--mmak-text:#f2f0ee;--mmak-soft:#a0968c;--mmak-line:rgb(255 240 225/.1);--mmak-num:"SF Pro Display",-apple-system,"Segoe UI Variable Display","Segoe UI",Roboto,"Helvetica Neue",system-ui,sans-serif;--gx:clamp(18px,3.4cqi,56px);--wmax:1360px;
 position:relative;width:100%;container-type:inline-size;background:var(--mmak-bg);color:var(--mmak-text);font:15.5px/1.6 var(--mm-font-body,system-ui,sans-serif);-webkit-font-smoothing:antialiased;overflow-x:clip}
-.mmak.mmak--light{--mmak-bg:#f3efe9;--mmak-bg2:#ebe5dc;--mmak-card:#fffdf9;--mmak-text:#1a1512;--mmak-soft:#6f665d;--mmak-line:rgb(26 21 18/.1)}
+.mmak.mmak--light{--mmak-bg:#f2f2f1;--mmak-bg2:#e8e8e6;--mmak-card:#ffffff;--mmak-text:#1a1512;--mmak-soft:#6f665d;--mmak-line:rgb(26 21 18/.1)}
 .mmak,.mmak *{box-sizing:border-box}
 :where(.mmak) button,:where(.mmak) input,:where(.mmak) textarea{font:inherit;color:inherit;border:0;background:none;padding:0;margin:0}
 :where(.mmak) button{cursor:pointer}
@@ -66,9 +66,10 @@ position:relative;width:100%;container-type:inline-size;background:var(--mmak-bg
 .mmak__w{max-width:var(--wmax);margin:0 auto;padding:0 var(--gx)}
 .mmak__sec{padding:clamp(44px,4.6vw,66px) 0}
 .mmak__eye{display:inline-flex;align-items:center;gap:10px;margin-bottom:16px;font-size:12.5px;font-weight:500;letter-spacing:.02em;color:var(--mmak-soft)}
+.mmak .mmak__sub{margin:0 0 20px;font-size:clamp(20px,2cqi,28px);font-weight:400;letter-spacing:-.01em;line-height:1.2;color:var(--mmak-text)}
 .mmak__eye::before{content:"";width:18px;height:1px;background:var(--mmak-a)}
 .mmak__h2{font-size:clamp(36px,5.2cqi,76px)}
-.mmak__h2 em{font-style:italic;font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;font-weight:400;color:var(--mmak-a)}
+.mmak__h2 em{font-style:normal;font-weight:400;color:var(--mmak-a)}
 .mmak__lead{margin:18px 0 0;max-width:50ch;font-size:clamp(16px,1.35cqi,19px);color:var(--mmak-soft)}
 .mmak__nav{position:absolute;z-index:20;left:0;right:0;top:0}
 .mmak__nav--solid{position:sticky;background:color-mix(in srgb,var(--mmak-bg) 92%,transparent);box-shadow:0 1px 0 var(--mmak-line)}
@@ -105,10 +106,7 @@ position:relative;width:100%;container-type:inline-size;background:var(--mmak-bg
 .mmak__legal{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:40px;font-size:12.5px;color:var(--mmak-soft)}
 .mmak__clock{font-variant-numeric:tabular-nums}
 .mmak__avail{display:inline-flex;align-items:center;gap:10px;font-size:13.5px;color:var(--mmak-soft)}
-.mmak__avail i{width:8px;height:8px;border-radius:50%;background:#58d68d;box-shadow:0 0 0 0 rgb(88 214 141/.5);animation:mmak-pulse 2.2s ease-out infinite}
-@keyframes mmak-pulse{0%{box-shadow:0 0 0 0 rgb(88 214 141/.5)}100%{box-shadow:0 0 0 9px rgb(88 214 141/0)}}
-.mmak [data-rv]{opacity:0;transform:translateY(28px);transition:opacity 1s cubic-bezier(.16,1,.3,1),transform 1.1s cubic-bezier(.16,1,.3,1);transition-delay:var(--d,0s)}
-.mmak [data-rv].in{opacity:1;transform:none}
+.mmak__avail i{width:8px;height:8px;border-radius:50%;background:#58d68d}
 .mmak__mask{display:block;overflow:hidden;padding-bottom:.06em}
 .mmak__mask > span{display:block;transform:translateY(105%);transition:transform 1.1s cubic-bezier(.16,1,.3,1);transition-delay:var(--d,0s)}
 .mmak__mask.in > span{transform:none}
@@ -123,7 +121,7 @@ position:relative;width:100%;container-type:inline-size;background:var(--mmak-bg
 :where(.mmak__layer > div > *){pointer-events:auto}
 .mmak-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 @container (max-width:820px){.mmak__links{display:none}.mmak__navin{justify-content:space-between}.mmak__fgrid{grid-template-columns:1fr 1fr}.mmak__fgrid > :first-child{grid-column:1/-1}}
-@media (prefers-reduced-motion:reduce){.mmak *{transition-duration:.01s!important;animation:none!important}.mmak [data-rv]{opacity:1;transform:none}.mmak__mask > span{transform:none}}
+@media (prefers-reduced-motion:reduce){.mmak *{transition-duration:.01s!important;animation:none!important}.mmak__mask > span{transform:none}}
 `;
 function haloInjectCss() {
   if (typeof document === "undefined" || document.getElementById("mmak-css")) return;
@@ -231,14 +229,14 @@ function haloTime(tz = "Europe/Lisbon") {
 }
 function haloFooter(email = "hello@leomarin.example") {
   return `<footer class="mmak__foot"><div class="mmak__w">
-    <div class="mmak__eye">Have something in mind?</div>
+    <h2 class="mmak__sub">Have something in mind?</h2>
     <button type="button" class="mmak__fbig" data-copy="${email}" aria-label="Copy ${email}">${"Let\u2019s talk".split("").map((c) => `<span>${c === " " ? "&nbsp;" : c}</span>`).join("")}<span style="color:var(--mmak-a)">.</span></button>
-    <p class="mmak__lead">${email} \xB7 I reply within a day.</p>
-    <div class="mmak__fgrid"><div><span class="mmak__avail"><i></i>Taking two projects from January</span><p style="margin:10px 0 0;font-size:13px;color:var(--mmak-soft)">Lisbon \xB7 <span class="mmak__clock" data-clock>${haloTime()}</span> local time</p></div>
+    <p class="mmak__lead">${email}. I reply within a day.</p>
+    <div class="mmak__fgrid"><div><span class="mmak__avail"><i></i>Taking two projects from January</span><p style="margin:10px 0 0;font-size:13px;color:var(--mmak-soft)">Lisbon, <span class="mmak__clock" data-clock>${haloTime()}</span> local time</p></div>
       <div><h4>Pages</h4><button type="button" data-nav="work">Work</button><button type="button" data-nav="about">About</button><button type="button" data-nav="contact">Contact</button></div>
       <div><h4>Elsewhere</h4><a href="#" onclick="return false">Dribbble</a><a href="#" onclick="return false">LinkedIn</a><a href="#" onclick="return false">GitHub</a><a href="#" onclick="return false">Read.cv</a></div>
       <div><h4>Notes</h4><a href="#" onclick="return false">Writing</a><a href="#" onclick="return false">Talks</a><a href="#" onclick="return false">Newsletter</a></div></div>
-    <div class="mmak__legal"><span>\xA9 2026 ${HALO_NAME.join(" ")} \xB7 Demo content</span><span>Designed and built by hand</span></div>
+    <div class="mmak__legal"><span>\xA9 2026 ${HALO_NAME.join(" ")}, Demo content</span><span>Designed and built by hand</span></div>
   </div></footer>`;
 }
 const HALO_PHOTOS = {
@@ -309,7 +307,7 @@ function haloMotion(root) {
     }),
     { threshold: 0.15 }
   );
-  root.querySelectorAll("[data-rv],.mmak__mask,[data-n]").forEach((el) => haloReduced() ? el.classList.add("in") : io.observe(el));
+  root.querySelectorAll(".mmak__mask,[data-n]").forEach((el) => haloReduced() ? el.classList.add("in") : io.observe(el));
   const px = Array.from(root.querySelectorAll("[data-px]"));
   let raf = 0;
   const tick = () => {
@@ -377,7 +375,7 @@ function haloFootWire(root, toast) {
   big?.addEventListener("click", () => {
     navigator.clipboard?.writeText(big.dataset.copy).catch(() => {
     });
-    toast("Email copied \xB7 talk soon", "copy");
+    toast("Email copied", "copy");
   });
   big?.querySelectorAll("span").forEach((s, i) => {
     s.addEventListener("mouseenter", () => {
@@ -590,20 +588,20 @@ function createHaloCase(host, opts = {}) {
   root.innerHTML = `
     ${haloNav("work")}
     <div class="mmak__w">
-      <div class="mmac__top"><div class="mmak__eye">Case study \xB7 ${p.year}</div><h1><span class="mmak__mask"><span>${p.title.split(" ")[0]}</span></span><span class="mmak__mask" style="--d:.12s"><span>${p.title.split(" ").slice(1).join(" ") || "case study"}</span></span></h1>
-        <div class="mmac__meta" data-rv><div><small>Client</small>${p.client}</div><div><small>Role</small>Lead designer, front end</div><div><small>Timeline</small>14 weeks, 2026</div><div><small>Team</small>2 engineers, 1 PM, me</div></div></div>
-      <div class="mmac__cover" data-rv>${haloImg(ph, p.photo, `${p.title} cover`, 2e3, 0, 70)}</div>
+      <div class="mmac__top"><h1><span class="mmak__mask"><span>${p.title.split(" ")[0]}</span></span><span class="mmak__mask" style="--d:.12s"><span>${p.title.split(" ").slice(1).join(" ") || "case study"}</span></span></h1>
+        <div class="mmac__meta"><div><small>Client</small>${p.client}</div><div><small>Role</small>Lead designer, front end</div><div><small>Timeline</small>14 weeks, 2026</div><div><small>Team</small>2 engineers, 1 PM, me</div></div></div>
+      <div class="mmac__cover">${haloImg(ph, p.photo, `${p.title} cover`, 2e3, 0, 70)}</div>
     </div>
-    <section class="mmak__sec"><div class="mmak__w mmac__two"><div><div class="mmak__eye">The problem</div><h2 class="mmak__h2" style="font-size:clamp(30px,3.6cqi,52px)">Fees people only saw <em>after</em> paying.</h2></div>
-      <div data-rv><p>Tidewater's app was fast and well liked, until the statement arrived. Card fees, currency spreads and late charges showed up a week later, and complaints about "hidden fees" were a third of all support tickets.</p><p>The brief was to make every cost visible before the tap, without turning checkout into a legal document. We rebuilt payments, the statement and the fee settings, and shipped them in three releases.</p></div></div></section>
-    <section class="mmak__sec" style="padding-top:0"><div class="mmak__w"><div class="mmak__eye">Process</div>
+    <section class="mmak__sec"><div class="mmak__w mmac__two"><div><h2 class="mmak__h2" style="font-size:clamp(30px,3.6cqi,52px)">Fees people only saw after paying.</h2></div>
+      <div><p>Tidewater's app was fast and well liked, until the statement arrived. Card fees, currency spreads and late charges showed up a week later, and complaints about "hidden fees" were a third of all support tickets.</p><p>The brief was to make every cost visible before the tap, without turning checkout into a legal document. We rebuilt payments, the statement and the fee settings, and shipped them in three releases.</p></div></div></section>
+    <section class="mmak__sec" style="padding-top:0"><div class="mmak__w"><h2 class="mmak__sub">Process</h2>
       <div class="mmac__steps" data-steps><div class="mmac__line"><i></i></div>${[["Weeks 1\u20132", "Listen", "Read 600 support tickets and sat with six agents. Mapped every fee to the moment it appears."], ["Weeks 3\u20135", "Sketch", "Forty paper flows, five prototypes, one rule: the price you see is the price you pay."], ["Weeks 6\u201311", "Build", "A fee preview component in React Native, a new statement and a settings page, shipped weekly."], ["Weeks 12\u201314", "Measure", "A/B tested with 80,000 people. Then rolled out to everyone in two days."]].map(([w, t, d]) => `<div class="mmac__step"><small>${w}</small><h3>${t}</h3><p>${d}</p></div>`).join("")}</div></div></section>
     <section class="mmak__sec" style="padding-top:0"><div class="mmak__w"><div style="display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:22px"><h2 class="mmak__h2" style="font-size:clamp(30px,3.6cqi,52px)">From sketch to shipped</h2><span class="mmak__lead" style="margin:0">Drag the line.</span></div>
       <div class="mmac__cmp" data-cmp role="slider" tabindex="0" aria-label="Compare the first sketch with the shipped screen" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">${haloImg(ph, "wire", "First paper sketch", 1800)}<div class="mmak__pic mmac__after" style="position:absolute;inset:0;background:none">${haloImg(ph, p.photo, "Shipped screen", 1800).replace('<span class="mmak__pic">', '<span class="mmak__pic" style="position:absolute;inset:0">')}</div><span class="mmac__lab" style="left:16px">Sketch, week 3</span><span class="mmac__lab" style="right:16px">Shipped, week 11</span><div class="mmac__h"><span>${haloIcon("drag", 22)}</span></div></div></div></section>
-    <section class="mmak__sec" style="padding-top:0"><div class="mmak__w"><div class="mmak__eye">Results</div>
-      <div class="mmac__res" data-rv><div><span class="mmak__num" data-n="-71%">-00%</span>fewer fee complaints in the first month</div><div><span class="mmak__num" data-n="4.8">0.0</span>App Store rating, up from 4.1</div><div><span class="mmak__num" data-n="+19%">+00%</span>more card payments abroad</div></div></div></section>
-    <section class="mmak__sec" style="padding-top:0"><div class="mmak__w"><div class="mmac__gal" data-rv>${haloImg(ph, "appLap", "Statement on desktop", 1300, 0, 30)}${haloImg(ph, "sketch", "Fee preview sketches", 900, 0, 30)}</div></div></section>
-    <section class="mmak__sec" style="padding-top:0"><div class="mmak__w"><figure style="margin:0" data-rv><blockquote class="mmac__quote">\u201CLeo made the fee screen the most trusted screen in our app. People screenshot it to show friends.\u201D</blockquote><figcaption class="mmak__lead">Mei Tanaka \xB7 Head of product, Tidewater</figcaption></figure></div></section>
+    <section class="mmak__sec" style="padding-top:0"><div class="mmak__w"><h2 class="mmak__sub">Results</h2>
+      <div class="mmac__res"><div><span class="mmak__num" data-n="-71%">-00%</span>fewer fee complaints in the first month</div><div><span class="mmak__num" data-n="4.8">0.0</span>App Store rating, up from 4.1</div><div><span class="mmak__num" data-n="+19%">+00%</span>more card payments abroad</div></div></div></section>
+    <section class="mmak__sec" style="padding-top:0"><div class="mmak__w"><div class="mmac__gal">${haloImg(ph, "appLap", "Statement on desktop", 1300, 0, 30)}${haloImg(ph, "sketch", "Fee preview sketches", 900, 0, 30)}</div></div></section>
+    <section class="mmak__sec" style="padding-top:0"><div class="mmak__w"><figure style="margin:0"><blockquote class="mmac__quote">\u201CLeo made the fee screen the most trusted screen in our app. People screenshot it to show friends.\u201D</blockquote><figcaption class="mmak__lead">Mei Tanaka, Head of product, Tidewater</figcaption></figure></div></section>
     <div class="mmak__w"><button type="button" class="mmac__next" data-next data-cur="Next"><small>Next project</small><b>${nxt.title}</b></button></div>
     ${haloFooter()}`;
   host.appendChild(root);

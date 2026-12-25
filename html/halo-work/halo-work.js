@@ -1,5 +1,5 @@
 /*!
- * Work · Motionmart · Halo portfolio kit
+ * Work, Motionmart, Halo portfolio kit
  * © 2026 Motionmart. Licensed for unlimited personal and commercial projects.
  * Redistribution or resale as components, templates or UI kits is not permitted.
  *
@@ -49,9 +49,9 @@ function injectCss() {
   document.head.appendChild(s);
 }
 const HALO_CSS = `
-.mmak{--mmak-a:var(--halo-accent,#ff7a1a);--mmak-ink:var(--halo-ink,#1a0b02);--mmak-bg:#0d0b0a;--mmak-bg2:#15110f;--mmak-card:#1a1614;--mmak-text:#f4eee7;--mmak-soft:#a0968c;--mmak-line:rgb(255 240 225/.1);--mmak-num:"SF Pro Display",-apple-system,"Segoe UI Variable Display","Segoe UI",Roboto,"Helvetica Neue",system-ui,sans-serif;--gx:clamp(18px,3.4cqi,56px);--wmax:1360px;
+.mmak{--mmak-a:var(--halo-accent,#ff7a1a);--mmak-ink:var(--halo-ink,#1a0b02);--mmak-bg:#0d0b0a;--mmak-bg2:#15110f;--mmak-card:#1a1614;--mmak-text:#f2f0ee;--mmak-soft:#a0968c;--mmak-line:rgb(255 240 225/.1);--mmak-num:"SF Pro Display",-apple-system,"Segoe UI Variable Display","Segoe UI",Roboto,"Helvetica Neue",system-ui,sans-serif;--gx:clamp(18px,3.4cqi,56px);--wmax:1360px;
 position:relative;width:100%;container-type:inline-size;background:var(--mmak-bg);color:var(--mmak-text);font:15.5px/1.6 var(--mm-font-body,system-ui,sans-serif);-webkit-font-smoothing:antialiased;overflow-x:clip}
-.mmak.mmak--light{--mmak-bg:#f3efe9;--mmak-bg2:#ebe5dc;--mmak-card:#fffdf9;--mmak-text:#1a1512;--mmak-soft:#6f665d;--mmak-line:rgb(26 21 18/.1)}
+.mmak.mmak--light{--mmak-bg:#f2f2f1;--mmak-bg2:#e8e8e6;--mmak-card:#ffffff;--mmak-text:#1a1512;--mmak-soft:#6f665d;--mmak-line:rgb(26 21 18/.1)}
 .mmak,.mmak *{box-sizing:border-box}
 :where(.mmak) button,:where(.mmak) input,:where(.mmak) textarea{font:inherit;color:inherit;border:0;background:none;padding:0;margin:0}
 :where(.mmak) button{cursor:pointer}
@@ -62,9 +62,10 @@ position:relative;width:100%;container-type:inline-size;background:var(--mmak-bg
 .mmak__w{max-width:var(--wmax);margin:0 auto;padding:0 var(--gx)}
 .mmak__sec{padding:clamp(44px,4.6vw,66px) 0}
 .mmak__eye{display:inline-flex;align-items:center;gap:10px;margin-bottom:16px;font-size:12.5px;font-weight:500;letter-spacing:.02em;color:var(--mmak-soft)}
+.mmak .mmak__sub{margin:0 0 20px;font-size:clamp(20px,2cqi,28px);font-weight:400;letter-spacing:-.01em;line-height:1.2;color:var(--mmak-text)}
 .mmak__eye::before{content:"";width:18px;height:1px;background:var(--mmak-a)}
 .mmak__h2{font-size:clamp(36px,5.2cqi,76px)}
-.mmak__h2 em{font-style:italic;font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;font-weight:400;color:var(--mmak-a)}
+.mmak__h2 em{font-style:normal;font-weight:400;color:var(--mmak-a)}
 .mmak__lead{margin:18px 0 0;max-width:50ch;font-size:clamp(16px,1.35cqi,19px);color:var(--mmak-soft)}
 .mmak__nav{position:absolute;z-index:20;left:0;right:0;top:0}
 .mmak__nav--solid{position:sticky;background:color-mix(in srgb,var(--mmak-bg) 92%,transparent);box-shadow:0 1px 0 var(--mmak-line)}
@@ -101,10 +102,7 @@ position:relative;width:100%;container-type:inline-size;background:var(--mmak-bg
 .mmak__legal{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:40px;font-size:12.5px;color:var(--mmak-soft)}
 .mmak__clock{font-variant-numeric:tabular-nums}
 .mmak__avail{display:inline-flex;align-items:center;gap:10px;font-size:13.5px;color:var(--mmak-soft)}
-.mmak__avail i{width:8px;height:8px;border-radius:50%;background:#58d68d;box-shadow:0 0 0 0 rgb(88 214 141/.5);animation:mmak-pulse 2.2s ease-out infinite}
-@keyframes mmak-pulse{0%{box-shadow:0 0 0 0 rgb(88 214 141/.5)}100%{box-shadow:0 0 0 9px rgb(88 214 141/0)}}
-.mmak [data-rv]{opacity:0;transform:translateY(28px);transition:opacity 1s cubic-bezier(.16,1,.3,1),transform 1.1s cubic-bezier(.16,1,.3,1);transition-delay:var(--d,0s)}
-.mmak [data-rv].in{opacity:1;transform:none}
+.mmak__avail i{width:8px;height:8px;border-radius:50%;background:#58d68d}
 .mmak__mask{display:block;overflow:hidden;padding-bottom:.06em}
 .mmak__mask > span{display:block;transform:translateY(105%);transition:transform 1.1s cubic-bezier(.16,1,.3,1);transition-delay:var(--d,0s)}
 .mmak__mask.in > span{transform:none}
@@ -119,7 +117,7 @@ position:relative;width:100%;container-type:inline-size;background:var(--mmak-bg
 :where(.mmak__layer > div > *){pointer-events:auto}
 .mmak-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 @container (max-width:820px){.mmak__links{display:none}.mmak__navin{justify-content:space-between}.mmak__fgrid{grid-template-columns:1fr 1fr}.mmak__fgrid > :first-child{grid-column:1/-1}}
-@media (prefers-reduced-motion:reduce){.mmak *{transition-duration:.01s!important;animation:none!important}.mmak [data-rv]{opacity:1;transform:none}.mmak__mask > span{transform:none}}
+@media (prefers-reduced-motion:reduce){.mmak *{transition-duration:.01s!important;animation:none!important}.mmak__mask > span{transform:none}}
 `;
 function haloInjectCss() {
   if (typeof document === "undefined" || document.getElementById("mmak-css")) return;
@@ -227,14 +225,14 @@ function haloTime(tz = "Europe/Lisbon") {
 }
 function haloFooter(email = "hello@leomarin.example") {
   return `<footer class="mmak__foot"><div class="mmak__w">
-    <div class="mmak__eye">Have something in mind?</div>
+    <h2 class="mmak__sub">Have something in mind?</h2>
     <button type="button" class="mmak__fbig" data-copy="${email}" aria-label="Copy ${email}">${"Let\u2019s talk".split("").map((c) => `<span>${c === " " ? "&nbsp;" : c}</span>`).join("")}<span style="color:var(--mmak-a)">.</span></button>
-    <p class="mmak__lead">${email} \xB7 I reply within a day.</p>
-    <div class="mmak__fgrid"><div><span class="mmak__avail"><i></i>Taking two projects from January</span><p style="margin:10px 0 0;font-size:13px;color:var(--mmak-soft)">Lisbon \xB7 <span class="mmak__clock" data-clock>${haloTime()}</span> local time</p></div>
+    <p class="mmak__lead">${email}. I reply within a day.</p>
+    <div class="mmak__fgrid"><div><span class="mmak__avail"><i></i>Taking two projects from January</span><p style="margin:10px 0 0;font-size:13px;color:var(--mmak-soft)">Lisbon, <span class="mmak__clock" data-clock>${haloTime()}</span> local time</p></div>
       <div><h4>Pages</h4><button type="button" data-nav="work">Work</button><button type="button" data-nav="about">About</button><button type="button" data-nav="contact">Contact</button></div>
       <div><h4>Elsewhere</h4><a href="#" onclick="return false">Dribbble</a><a href="#" onclick="return false">LinkedIn</a><a href="#" onclick="return false">GitHub</a><a href="#" onclick="return false">Read.cv</a></div>
       <div><h4>Notes</h4><a href="#" onclick="return false">Writing</a><a href="#" onclick="return false">Talks</a><a href="#" onclick="return false">Newsletter</a></div></div>
-    <div class="mmak__legal"><span>\xA9 2026 ${HALO_NAME.join(" ")} \xB7 Demo content</span><span>Designed and built by hand</span></div>
+    <div class="mmak__legal"><span>\xA9 2026 ${HALO_NAME.join(" ")}, Demo content</span><span>Designed and built by hand</span></div>
   </div></footer>`;
 }
 const HALO_PHOTOS = {
@@ -305,7 +303,7 @@ function haloMotion(root) {
     }),
     { threshold: 0.15 }
   );
-  root.querySelectorAll("[data-rv],.mmak__mask,[data-n]").forEach((el) => haloReduced() ? el.classList.add("in") : io.observe(el));
+  root.querySelectorAll(".mmak__mask,[data-n]").forEach((el) => haloReduced() ? el.classList.add("in") : io.observe(el));
   const px = Array.from(root.querySelectorAll("[data-px]"));
   let raf = 0;
   const tick = () => {
@@ -373,7 +371,7 @@ function haloFootWire(root, toast) {
   big?.addEventListener("click", () => {
     navigator.clipboard?.writeText(big.dataset.copy).catch(() => {
     });
-    toast("Email copied \xB7 talk soon", "copy");
+    toast("Email copied", "copy");
   });
   big?.querySelectorAll("span").forEach((s, i) => {
     s.addEventListener("mouseenter", () => {
@@ -585,11 +583,11 @@ function createHaloWork(host, opts = {}) {
   root.innerHTML = `
     ${haloNav("work")}
     <div class="mmak__w">
-      <div class="mmaw__top"><h1><span class="mmak__mask"><span>Work</span></span><sup data-count>06</sup></h1><p class="mmak__lead">Selected projects from 2023 to now. Most of them I designed and built; a few I led with a small team.</p></div>
+      <div class="mmaw__top"><h1><span class="mmak__mask"><span>Work</span></span><sup data-count>6</sup></h1><p class="mmak__lead">Selected projects from 2023 to now. Most of them I designed and built; a few I led with a small team.</p></div>
       <div class="mmaw__bar"><div role="group" aria-label="Filter">${TAGS.map((t, i) => `<button type="button" class="mmak__chip" aria-pressed="${i === 0}" data-tag="${t}">${t}</button>`).join("")}</div>
         <div role="group" aria-label="View"><button type="button" class="mmak__chip" aria-pressed="true" data-view="list">List</button><button type="button" class="mmak__chip" aria-pressed="false" data-view="grid">Grid</button></div></div>
       <div class="mmaw__view mmaw__rows" data-list>${HALO_WORK.map((p) => `<button type="button" class="mmaw__row" data-p="${p.id}" data-tags="${p.tags.join(" ")}" data-cur="Open" aria-label="${p.title}, ${p.year}"><span class="mmak__num">${p.year}</span><h2>${p.title}</h2><p>${p.line}</p>${haloIcon("ne", 26)}</button>`).join("")}</div>
-      <div class="mmaw__view mmaw__grid" data-grid hidden>${HALO_WORK.map((p) => `<button type="button" class="mmaw__card" data-p="${p.id}" data-tags="${p.tags.join(" ")}" data-cur="Open" style="--t:${p.tone}"><div class="mmaw__ci">${haloImg(ph, p.photo, p.title, 800)}<span class="t">${p.tags[0]}</span></div><h3>${p.title}</h3><p>${p.client} \xB7 ${p.year}</p></button>`).join("")}</div>
+      <div class="mmaw__view mmaw__grid" data-grid hidden>${HALO_WORK.map((p) => `<button type="button" class="mmaw__card" data-p="${p.id}" data-tags="${p.tags.join(" ")}" data-cur="Open" style="--t:${p.tone}"><div class="mmaw__ci">${haloImg(ph, p.photo, p.title, 800)}<span class="t">${p.tags[0]}</span></div><h3>${p.title}</h3><p>${p.client}, ${p.year}</p></button>`).join("")}</div>
       <div style="height:clamp(32px,4cqi,56px)"></div>
     </div>
     ${haloFooter()}
@@ -606,7 +604,7 @@ function createHaloWork(host, opts = {}) {
   $$("[data-p]").forEach((b) => b.addEventListener("click", () => opts.onNavigate?.("case")));
   let tag = "All";
   const count = $("[data-count]");
-  haloRoll(count, "06");
+  haloRoll(count, "6");
   const apply = () => {
     const items = $$("[data-p]");
     const before = new Map(items.map((i) => [i, i.getBoundingClientRect()]));
@@ -617,7 +615,7 @@ function createHaloWork(host, opts = {}) {
       if (on2) n++;
     });
     $$("[data-grid] [data-p]").forEach((r) => r.classList.toggle("gone", !(tag === "All" || r.dataset.tags.split(" ").includes(tag))));
-    haloRoll(count, String(n).padStart(2, "0"));
+    haloRoll(count, String(n));
     if (haloReduced()) return;
     items.forEach((i) => {
       if (i.classList.contains("gone") || !i.offsetParent) return;
@@ -661,8 +659,7 @@ function createHaloWork(host, opts = {}) {
     pos.vy += (k * (aim.y - pos.y) - c * pos.vy) * dt;
     pos.x += pos.vx * dt;
     pos.y += pos.vy * dt;
-    const tilt = Math.max(-14, Math.min(14, pos.vx * 0.012));
-    fl.style.transform = `translate(${pos.x.toFixed(1)}px,${pos.y.toFixed(1)}px) rotate(${tilt.toFixed(2)}deg) scale(${on ? 1 : 0.6})`;
+    fl.style.transform = `translate(${pos.x.toFixed(1)}px,${pos.y.toFixed(1)}px) scale(${on ? 1 : 0.6})`;
   });
   if (opts.autoplay) {
     const click = (s) => $(s).click();
